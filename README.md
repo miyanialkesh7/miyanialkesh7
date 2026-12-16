@@ -92,7 +92,7 @@ I am deeply committed to giving back to the community and improving the web plat
 </p>
 
 <!-- showcase:start -->
-**31 free WordPress.org plugins** (18,270+ combined active installs) and **160 merged pull requests** across **48 projects owned by others**. [See the full showcase →](https://miyanialkesh7.github.io/contributions/)
+**31 free WordPress.org plugins** (18,280+ combined active installs) and **160 merged pull requests** across **48 projects owned by others**. [See the full showcase →](https://miyanialkesh7.github.io/contributions/)
 
 Most-installed plugins: [Blogmentor – Blog Layouts for Elementor](https://wordpress.org/plugins/blogmentor/), [Card Elements for Elementor](https://wordpress.org/plugins/card-elements-for-elementor/), [Layouts for WPBakery](https://wordpress.org/plugins/layouts-for-wpbakery/), [Online Active Users](https://wordpress.org/plugins/online-active-users/), [Item Lists for Elementor](https://wordpress.org/plugins/item-lists-for-elementor/).
 
@@ -107,7 +107,7 @@ Most-installed plugins: [Blogmentor – Blog Layouts for Elementor](https://word
 | [ProWoos-Devs/bot-storm-radar](https://github.com/ProWoos-Devs/bot-storm-radar) | 6 | ★ 0 |
 | [angelorocha/wpss-ultimate-user-management](https://github.com/angelorocha/wpss-ultimate-user-management) | 5 | ★ 5 |
 
-<sub>Updated 2026-12-14 from public GitHub and WordPress.org data.</sub>
+<sub>Updated 2026-12-16 from public GitHub and WordPress.org data.</sub>
 <!-- showcase:end -->
 
 ---
