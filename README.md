@@ -107,7 +107,7 @@ Most-installed plugins: [Blogmentor – Blog Layouts for Elementor](https://word
 | [ProWoos-Devs/bot-storm-radar](https://github.com/ProWoos-Devs/bot-storm-radar) | 6 | ★ 0 |
 | [angelorocha/wpss-ultimate-user-management](https://github.com/angelorocha/wpss-ultimate-user-management) | 5 | ★ 5 |
 
-<sub>Updated 2026-12-17 from public GitHub and WordPress.org data.</sub>
+<sub>Updated 2026-12-18 from public GitHub and WordPress.org data.</sub>
 <!-- showcase:end -->
 
 ---
