@@ -92,22 +92,22 @@ I am deeply committed to giving back to the community and improving the web plat
 </p>
 
 <!-- showcase:start -->
-**31 free WordPress.org plugins** (18,270+ combined active installs) and **185 merged pull requests** across **53 projects owned by others**. [See the full showcase →](https://miyanialkesh7.github.io/contributions/)
+**31 free WordPress.org plugins** (18,270+ combined active installs) and **186 merged pull requests** across **53 projects owned by others**. [See the full showcase →](https://miyanialkesh7.github.io/contributions/)
 
 Most-installed plugins: [Blogmentor – Blog Layouts for Elementor](https://wordpress.org/plugins/blogmentor/), [Card Elements for Elementor](https://wordpress.org/plugins/card-elements-for-elementor/), [Layouts for WPBakery](https://wordpress.org/plugins/layouts-for-wpbakery/), [Online Active Users](https://wordpress.org/plugins/online-active-users/), [Item Lists for Elementor](https://wordpress.org/plugins/item-lists-for-elementor/).
 
 | Project | Merged PRs | Stars |
 |---|---:|---:|
+| [PopupMaker/Popup-Maker](https://github.com/PopupMaker/Popup-Maker) | 10 | ★ 110 |
 | [vcns/security-automation-manager](https://github.com/vcns/security-automation-manager) | 10 | ★ 4 |
 | [hsxk/WP-Branches-For-Post](https://github.com/hsxk/WP-Branches-For-Post) | 10 | ★ 2 |
-| [PopupMaker/Popup-Maker](https://github.com/PopupMaker/Popup-Maker) | 9 | ★ 110 |
 | [qtranslate/qtranslate-xt](https://github.com/qtranslate/qtranslate-xt) | 7 | ★ 609 |
 | [jnealey-godaddy/designsetgo](https://github.com/jnealey-godaddy/designsetgo) | 7 | ★ 13 |
 | [rejuancse/zepblocks](https://github.com/rejuancse/zepblocks) | 7 | ★ 0 |
 | [ronalfy/updatebee](https://github.com/ronalfy/updatebee) | 6 | ★ 4 |
 | [ProWoos-Devs/bot-storm-radar](https://github.com/ProWoos-Devs/bot-storm-radar) | 6 | ★ 0 |
 
-<sub>Updated 2026-12-19 from public GitHub and WordPress.org data.</sub>
+<sub>Updated 2026-12-20 from public GitHub and WordPress.org data.</sub>
 <!-- showcase:end -->
 
 ---
