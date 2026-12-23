@@ -92,7 +92,7 @@ I am deeply committed to giving back to the community and improving the web plat
 </p>
 
 <!-- showcase:start -->
-**31 free WordPress.org plugins** (18,270+ combined active installs) and **190 merged pull requests** across **54 projects owned by others**. [See the full showcase →](https://miyanialkesh7.github.io/contributions/)
+**31 free WordPress.org plugins** (18,280+ combined active installs) and **194 merged pull requests** across **56 projects owned by others**. [See the full showcase →](https://miyanialkesh7.github.io/contributions/)
 
 Most-installed plugins: [Blogmentor – Blog Layouts for Elementor](https://wordpress.org/plugins/blogmentor/), [Card Elements for Elementor](https://wordpress.org/plugins/card-elements-for-elementor/), [Layouts for WPBakery](https://wordpress.org/plugins/layouts-for-wpbakery/), [Online Active Users](https://wordpress.org/plugins/online-active-users/), [Item Lists for Elementor](https://wordpress.org/plugins/item-lists-for-elementor/).
 
@@ -102,12 +102,12 @@ Most-installed plugins: [Blogmentor – Blog Layouts for Elementor](https://word
 | [vcns/security-automation-manager](https://github.com/vcns/security-automation-manager) | 10 | ★ 4 |
 | [hsxk/WP-Branches-For-Post](https://github.com/hsxk/WP-Branches-For-Post) | 10 | ★ 2 |
 | [qtranslate/qtranslate-xt](https://github.com/qtranslate/qtranslate-xt) | 7 | ★ 609 |
+| [Ultimate-Multisite/ultimate-multisite](https://github.com/Ultimate-Multisite/ultimate-multisite) | 7 | ★ 222 |
 | [jnealey-godaddy/designsetgo](https://github.com/jnealey-godaddy/designsetgo) | 7 | ★ 13 |
 | [rejuancse/zepblocks](https://github.com/rejuancse/zepblocks) | 7 | ★ 0 |
 | [ronalfy/updatebee](https://github.com/ronalfy/updatebee) | 6 | ★ 4 |
-| [ProWoos-Devs/bot-storm-radar](https://github.com/ProWoos-Devs/bot-storm-radar) | 6 | ★ 0 |
 
-<sub>Updated 2026-12-22 from public GitHub and WordPress.org data.</sub>
+<sub>Updated 2026-12-23 from public GitHub and WordPress.org data.</sub>
 <!-- showcase:end -->
 
 ---
