@@ -107,7 +107,7 @@ Most-installed plugins: [Blogmentor – Blog Layouts for Elementor](https://word
 | [rejuancse/zepblocks](https://github.com/rejuancse/zepblocks) | 7 | ★ 0 |
 | [ronalfy/updatebee](https://github.com/ronalfy/updatebee) | 6 | ★ 4 |
 
-<sub>Updated 2026-12-26 from public GitHub and WordPress.org data.</sub>
+<sub>Updated 2026-12-27 from public GitHub and WordPress.org data.</sub>
 <!-- showcase:end -->
 
 ---
