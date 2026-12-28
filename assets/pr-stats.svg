@@ -43,7 +43,7 @@
         font-size="32"
         font-weight="700"
         fill="#ffffff">
-    198
+    209
   </text>
 
   <!-- Open PRs -->
@@ -71,7 +71,7 @@
         font-size="32"
         font-weight="700"
         fill="#ffffff">
-    291
+    278
   </text>
 
   <!-- Total PRs -->
@@ -99,7 +99,7 @@
         font-size="32"
         font-weight="700"
         fill="#ffffff">
-    489
+    487
   </text>
 
 </svg>
