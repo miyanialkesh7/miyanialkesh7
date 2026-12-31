@@ -92,22 +92,22 @@ I am deeply committed to giving back to the community and improving the web plat
 </p>
 
 <!-- showcase:start -->
-**31 free WordPress.org plugins** (18,280+ combined active installs) and **229 merged pull requests** across **62 projects owned by others**. [See the full showcase →](https://miyanialkesh7.github.io/contributions/)
+**31 free WordPress.org plugins** (18,280+ combined active installs) and **234 merged pull requests** across **63 projects owned by others**. [See the full showcase →](https://miyanialkesh7.github.io/contributions/)
 
 Most-installed plugins: [Blogmentor – Blog Layouts for Elementor](https://wordpress.org/plugins/blogmentor/), [Card Elements for Elementor](https://wordpress.org/plugins/card-elements-for-elementor/), [Layouts for WPBakery](https://wordpress.org/plugins/layouts-for-wpbakery/), [Online Active Users](https://wordpress.org/plugins/online-active-users/), [Item Lists for Elementor](https://wordpress.org/plugins/item-lists-for-elementor/).
 
 | Project | Merged PRs | Stars |
 |---|---:|---:|
 | [PopupMaker/Popup-Maker](https://github.com/PopupMaker/Popup-Maker) | 11 | ★ 110 |
+| [WordPress/wordcamp.org](https://github.com/WordPress/wordcamp.org) | 10 | ★ 162 |
 | [vcns/security-automation-manager](https://github.com/vcns/security-automation-manager) | 10 | ★ 4 |
 | [hsxk/WP-Branches-For-Post](https://github.com/hsxk/WP-Branches-For-Post) | 10 | ★ 2 |
-| [WordPress/wordcamp.org](https://github.com/WordPress/wordcamp.org) | 8 | ★ 162 |
 | [qtranslate/qtranslate-xt](https://github.com/qtranslate/qtranslate-xt) | 7 | ★ 610 |
 | [Ultimate-Multisite/ultimate-multisite](https://github.com/Ultimate-Multisite/ultimate-multisite) | 7 | ★ 222 |
 | [WordPress/WPCredits](https://github.com/WordPress/WPCredits) | 7 | ★ 17 |
 | [jnealey-godaddy/designsetgo](https://github.com/jnealey-godaddy/designsetgo) | 7 | ★ 13 |
 
-<sub>Updated 2026-12-30 from public GitHub and WordPress.org data.</sub>
+<sub>Updated 2026-12-31 from public GitHub and WordPress.org data.</sub>
 <!-- showcase:end -->
 
 ---
